@@ -16,6 +16,24 @@
       "message": "Duplicate of \n https://gerrit.aospa.co/c/AOSPA/android_packages_apps_ParanoidPapers/+/40797",
       "revId": "257f04d0603bf2df20aadec63eff71a49ccdd07f",
       "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f30abdd2_ea89c5e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000730
+      },
+      "writtenOn": "2025-05-07T12:59:51Z",
+      "side": 1,
+      "message": "Oho",
+      "parentUuid": "2fcc5a2c_eb03cc75",
+      "revId": "257f04d0603bf2df20aadec63eff71a49ccdd07f",
+      "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
     }
   ]
 }
